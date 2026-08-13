@@ -1,0 +1,6 @@
+{
+  "name": "شُعبة حرفي الأدوات الصحية",
+  "description": "الموقع التجاري الفاخر لشُعبة حرفي الأدوات الصحية، تجهيزات الحمامات والسباكة الحديثة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
